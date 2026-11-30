@@ -8,6 +8,13 @@ astro dev --background
 
 Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
 
+## Local review workflow
+
+Prepare and validate changes, then stage them locally for the maintainer to review.
+Leave commits, pushes, and pull request creation to the maintainer unless explicitly
+requested for the current task. Do not reopen a closed pull request without an
+explicit request.
+
 ## Development philosophy
 
 - Prefer simple solutions that are easy to understand and maintain.
