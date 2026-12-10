@@ -23,11 +23,12 @@ No lint or test scripts are configured.
 | File | Purpose |
 | --- | --- |
 | `src/pages/index.astro` | Prerendered landing page |
-| `src/data/site.ts` | Profile, links, canonical URL, projects |
+| `src/data/site.ts` | Profile, canonical URL, and links shared by the homepage and its Person JSON-LD |
 | `src/components/EmailReveal.astro` | Optional email interaction |
-| `src/layouts/Layout.astro` | Metadata |
+| `src/layouts/Layout.astro` | Shared metadata and a head slot for page-specific metadata |
 | `src/styles/global.css` | Styles and responsive rules |
 | `public/favicon.svg` | Browser icon |
+| `public/wilfrid-girard.webp` | Local homepage portrait, resized for display at up to 288 CSS pixels |
 | `public/social-card.svg`, `public/social-card.png` | Editable social artwork and 1200 × 630 published preview; regenerate the PNG when changing its SVG or page headline |
 | `public/.assetsignore` | Excludes Worker/routing files from public asset uploads |
 
@@ -42,8 +43,8 @@ The README displays the image at 640 pixels wide and links it to `https://wilfri
 To refresh it:
 
 1. Run `npm run build`, then `npm run astro -- preview --background --port 4322`.
-2. Open `http://localhost:4322/` in a desktop browser at normal zoom. Capture only the header and hero introduction, ending before the About section, without browser chrome or development controls. The current crop is 1265 × 827 pixels; adjust the crop if the layout changes so the title and buttons remain fully visible.
-3. Add a 3-pixel border (`#8b9eaa`) on all four sides of the fresh capture, then save it as `docs/images/site-preview.jpg`, replacing the existing image. Use JPEG to keep the README preview lightweight. Add the border only once; the current bordered image is 1271 × 833 pixels.
+2. Open `http://localhost:4322/` in a desktop browser at normal zoom. Capture only the header and hero introduction, ending before the About section, without browser chrome or development controls. Use a viewport wide enough to show the title, portrait, and buttons together.
+3. Add a 3-pixel border (`#8b9eaa`) on all four sides of the fresh capture, then save it as `docs/images/site-preview.jpg`, replacing the existing image. Use JPEG to keep the README preview lightweight.
 4. Open the image and check that the header, title, buttons, and border render correctly. Keep the 640-pixel display width and verify that clicking the README image opens `https://wilfrid.net`.
 5. Stop the preview with `npm run astro -- preview stop`.
 

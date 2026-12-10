@@ -1,11 +1,21 @@
 export const site = {
   name: 'wilfrid.net',
   fullName: 'Wilfrid Girard',
-  url: 'https://wilfrid.net',
-  title: 'Wilfrid Girard — Software engineering, graphics & AI',
-  description: 'Wilfrid Girard, software engineer working across C++, real-time graphics, and low-level systems. Exploring GPU computing, machine learning, and AI engineering.',
-  github: 'https://github.com/wilfrid-labs',
-  linkedin: 'https://www.linkedin.com/in/wilfrid',
+  jobTitle: 'Software Engineer',
+  url: 'https://wilfrid.net/',
+  title: 'Wilfrid Girard - Software Engineer in Real-Time Graphics and GPU Systems',
+  description: 'Wilfrid Girard is a software engineer with 20+ years of experience, including 15+ in real-time graphics and GPU systems. Open to senior, principal, and technical leadership roles.',
+  portrait: '/wilfrid-girard.webp',
+  githubOrganization: 'https://github.com/wilfrid-labs',
+};
+
+export const profiles = {
+  linkedin: 'https://www.linkedin.com/in/wilfrid/',
+  github: 'https://github.com/wilfrid-tech',
+  cgDevX: 'https://x.com/_cg_dev',
+  cgDevMastodon: 'https://mastodon.gamedev.place/@_cg_dev',
+  stackExchange: 'https://computergraphics.stackexchange.com/users/110/wip',
+  area51: 'https://area51.stackexchange.com/users/78014/wil?tab=activity',
 };
 
 export const projects = [

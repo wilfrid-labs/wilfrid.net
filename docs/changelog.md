@@ -2,6 +2,13 @@
 
 Short notes on user-visible changes and decisions. Keep entries brief; detailed setup belongs in the maintenance notes and architecture decisions.
 
+## 2026-12-10
+
+- Broadened career interests to semiconductor software and hardware, clarified CG Dev activity, linked the Computer Graphics profile, and spread contact options across four larger icons.
+- Updated the homepage with a portrait, graphics and console experience, availability, and the upcoming machine learning programme.
+- Added CG Dev and Computer Graphics Stack Exchange contributions and linked verified profiles in homepage Person structured data.
+- Refreshed the social card and README screenshot to match the homepage.
+
 ## 2026-11-27
 
 - Recorded the local review workflow in AGENTS.md: agents stage validated changes; the maintainer reviews, commits, pushes, and opens PRs unless explicitly requested otherwise.

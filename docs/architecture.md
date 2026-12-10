@@ -13,6 +13,8 @@ Follow [AGENTS.md](../AGENTS.md): prefer simple, maintainable solutions and avoi
 
 Revisit these decisions when a concrete feature requires it. Prefer adding capabilities at the point of use over infrastructure for hypothetical needs.
 
+The homepage emits Schema.org Person JSON-LD through the layout’s head slot. It shares the canonical URL, portrait, and profile links with the visible page and identifies Wilfrid independently of any future writing system. The wilfrid-labs organization remains a project link.
+
 ## Visual design
 
 The site uses a white background, dark text, and a muted blue accent. Georgia headings, generous line spacing, and restrained diagrams support unhurried reading. Colors and font stacks are defined in `src/styles/global.css`; system fonts avoid external font requests. Project illustrations are decorative diagrams, not repository screenshots or measured results.

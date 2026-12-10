@@ -1,14 +1,14 @@
 # wilfrid.net
 
-The personal website of **Wilfrid Girard**, a software engineer with around 20 years of experience in real-time graphics and performance-focused systems. My work at Unity and Silicon Studio spans graphics technology, console platforms, and rendering research. I’m now exploring GPU computing, machine learning, and AI infrastructure.
+The personal website of **Wilfrid Girard**, a software engineer with 20+ years of experience, including 15+ in real-time graphics and GPU systems. My work at Unity and Silicon Studio spans graphics technology, console platforms, and rendering research. I’m exploring machine learning and the systems that run it.
 
-[LinkedIn](https://www.linkedin.com/in/wilfrid) · [GitHub](https://github.com/wilfrid-labs) · [Book a conversation](https://calendly.com/wilfrid-girard)
+[LinkedIn](https://www.linkedin.com/in/wilfrid/) · [wilfrid-labs on GitHub](https://github.com/wilfrid-labs) · [Book a conversation](https://calendly.com/wilfrid-girard)
 
 <a href="https://wilfrid.net"><img src="docs/images/site-preview.jpg" alt="Visit wilfrid.net — preview of the homepage header and introduction" width="640"></a>
 
 ## About this repository
 
-This site brings together my background, selected projects, and contact links, with space for future writing and interactive experiments.
+This site brings together my background, selected projects, community contributions, and contact links, with space for future writing and interactive experiments.
 
 Built with **Astro, TypeScript, and plain CSS**, it reflects a preference for simple, fast, maintainable software:
 
